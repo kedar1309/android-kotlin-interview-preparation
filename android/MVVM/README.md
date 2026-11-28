@@ -2,4 +2,6 @@
 
 ## LinkedIn Post
 
-![MVVM Architecture](images/MVVM.png)
+<img src="images/MVVM.png"
+alt="MVVM Architecture LinkedIn Post"
+width="700"/> 
