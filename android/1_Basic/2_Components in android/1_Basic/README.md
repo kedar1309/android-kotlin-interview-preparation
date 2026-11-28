@@ -1,3 +1,8 @@
+
+<img src="images/Components.png"
+alt="MVI Architecture LinkedIn Post"
+width="900"/>
+
 # Android Application Components
 
 ## 1. Introduction
