@@ -1,3 +1,7 @@
+<img src="images/Kotlin Higher-Order Functions Infographic.png"
+alt="Kotlin Collections Infographic Guide LinkedIn Post"
+width="900"/>
+
 # Kotlin Higher-Order Functions
 
 ## 1. What is a Higher-Order Function?

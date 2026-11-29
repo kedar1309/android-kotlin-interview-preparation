@@ -1,3 +1,8 @@
+<img src="images/Kotlin Collections Infographic Guide.png"
+alt="Kotlin Collections Infographic Guide LinkedIn Post"
+width="900"/>
+
+
 # Kotlin Collections
 
 ## 1. What are Collections in Kotlin?

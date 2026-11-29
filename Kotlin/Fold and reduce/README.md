@@ -1,3 +1,7 @@
+<img src="images/Kotlin fold() vs reduce() Infographic.png"
+alt="Kotlin Collections Infographic Guide LinkedIn Post"
+width="900"/>
+
 # Kotlin fold() vs reduce()
 
 ## 1. What are fold() and reduce()?

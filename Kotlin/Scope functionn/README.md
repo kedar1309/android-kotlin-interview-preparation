@@ -1,3 +1,8 @@
+
+<img src="images/ScopeFunctions.png"
+alt="ScopeFunctions LinkedIn Post"
+width="900"/>
+
 # Kotlin Scope Functions
 
 ## 1. What Are Scope Functions?

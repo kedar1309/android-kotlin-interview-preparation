@@ -1,3 +1,8 @@
+
+<img src="images/Sealed.png"
+alt="Sealed class"
+width="900"/>
+
 # Kotlin Sealed Class and Sealed Interface
 
 ## 1. What Is a Sealed Class?
