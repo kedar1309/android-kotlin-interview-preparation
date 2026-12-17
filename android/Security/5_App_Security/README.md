@@ -1,6 +1,6 @@
 # Android Security – App Security
 
-<img src="images/Android Exponential Backoff Guide.png"
+<img src="images/AndroidAppSecurity.png"
 alt="Android Exponential Backoff Guide LinkedIn Post"
 width="900"/>
 
