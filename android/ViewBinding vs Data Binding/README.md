@@ -1,6 +1,6 @@
 # Android – ViewBinding vs DataBinding
 
-<img src="images/Android ViewBinding vs DataBinding Guide.png"
+<img src="images/ViewBindingDataBinding.png"
 alt="Android ViewBinding vs DataBinding Guide"
 width="900"/>
 
