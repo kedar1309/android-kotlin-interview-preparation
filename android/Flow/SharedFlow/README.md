@@ -1,6 +1,6 @@
 # Kotlin SharedFlow – Android
 
-<img src="images/Android Kotlin SharedFlow Guide.png"
+<img src="images/SharedFlow.png"
 alt="Android Kotlin SharedFlow Guide"
 width="900"/>
 

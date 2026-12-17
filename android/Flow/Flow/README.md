@@ -1,6 +1,6 @@
 # Kotlin Flow – Android
 
-<img src="images/Android Kotlin Flow Guide.png"
+<img src="images/Android_flow.png"
 alt="Android Kotlin Flow Guide"
 width="900"/>
 

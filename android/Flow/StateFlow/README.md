@@ -1,6 +1,6 @@
 # Kotlin StateFlow – Android
 
-<img src="images/Android Kotlin StateFlow Guide.png"
+<img src="images/StateFlow.png"
 alt="Android Kotlin StateFlow Guide"
 width="900"/>
 
