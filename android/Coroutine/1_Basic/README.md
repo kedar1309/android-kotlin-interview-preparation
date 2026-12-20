@@ -1,6 +1,6 @@
 # Kotlin Coroutines – Basics (Android)
 
-<img src="images/Android Coroutine Basics Guide.png"
+<img src="images/Coroutine.png"
 alt="Android Kotlin Coroutines Basics – launch vs async, Dispatchers, CoroutineScope and Structured Concurrency"
 width="900"/>
 

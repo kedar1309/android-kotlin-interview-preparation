@@ -1,6 +1,6 @@
 # Kotlin Coroutines – Exception Handling (Android)
 
-<img src="images/Android Coroutine Exception Handling Guide.png"
+<img src="images/Coroutine1.png"
 alt="Android Kotlin Coroutine Exception Handling Guide"
 width="900"/>
 

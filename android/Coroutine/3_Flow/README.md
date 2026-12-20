@@ -1,6 +1,6 @@
 # Kotlin Coroutines – Flow (Android)
 
-<img src="images/Android Coroutine Flow Guide.png"
+<img src="images/Coroutine1.png"
 alt="Android Kotlin Coroutine Flow Guide"
 width="900"/>
 

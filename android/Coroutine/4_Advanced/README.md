@@ -1,6 +1,6 @@
 # Kotlin Coroutines – Advanced Flow
 
-<img src="images/Android Coroutine Flow Advanced Guide.png"
+<img src="images/Coroutine1.png"
 alt="Android Kotlin Coroutine Advanced Flow Guide"
 width="900"/>
 
