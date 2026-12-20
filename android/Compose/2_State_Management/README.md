@@ -1,6 +1,6 @@
 # Jetpack Compose – State Management
 
-<img src="images/Android Exponential Backoff Guide.png"
+<img src="images/Compose2.png"
 alt="Android Exponential Backoff Guide LinkedIn Post"
 width="900"/>
 
