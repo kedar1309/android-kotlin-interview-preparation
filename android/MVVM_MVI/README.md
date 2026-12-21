@@ -3,7 +3,7 @@
 
 <img src="images/MVVMMVI.png"
 alt="MVVM_MVI Architecture LinkedIn Post"
-width="600"/>
+width="900"/>
 
 <img src="images/MVVM_MVI.png"
 alt="MVVM_MVI Architecture LinkedIn Post"
