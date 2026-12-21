@@ -1,6 +1,6 @@
 # Design a Robust Networking Layer – Android (Kotlin)
 
-<img src="images/Android Robust Networking Layer Guide.png"
+<img src="images/Networking.png"
 alt="Android Robust Networking Layer Architecture Guide"
 width="900"/>
 
