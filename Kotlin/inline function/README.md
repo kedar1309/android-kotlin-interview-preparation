@@ -1,7 +1,9 @@
 <img src="images/Kotlin Inline Functions Infographic.png"
 alt="Kotlin Collections Infographic Guide LinkedIn Post"
 width="900"/>
-
+<img src="images/Innline.png"
+alt="Kotlin Collections Infographic Guide LinkedIn Post"
+width="900"/>
 # Kotlin Inline Functions and Inline Keyword
 
 ## 1. What is an Inline Function?
