@@ -1,6 +1,6 @@
 # Hilt – Dependency Injection Scopes (Android)
 
-<img src="images/Android Hilt Scopes Guide.png"
+<img src="images/Dependency2.png"
 alt="Android Hilt Dependency Injection Scopes – Singleton, ActivityRetainedScoped and ViewModelScoped"
 width="900"/>
 
