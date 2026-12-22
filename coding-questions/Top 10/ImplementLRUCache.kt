@@ -32,19 +32,9 @@ Explanation: After accessing key 1, key 2 becomes least recently used. Inserting
 
 class LRUCache(private val capacity: Int) {
 
-    private val cache = object :
-        LinkedHashMap<Int, Int>(
-            capacity.coerceAtLeast(1),
-            0.75f,
-            true
-        ) {
-
-        override fun removeEldestEntry(
-            eldest: MutableMap.MutableEntry<Int, Int>?
-        ): Boolean {
-            return size > capacity
-        }
-    }
+    private val cache = LinkedHashMap<Int, Int>(
+        16, 0.75f, true
+    )
 
     fun get(key: Int): Int {
         return cache[key] ?: -1
@@ -54,6 +44,11 @@ class LRUCache(private val capacity: Int) {
         if (capacity <= 0) return
 
         cache[key] = value
+
+        if (cache.size > capacity) {
+            val eldestKey = cache.keys.first()
+            cache.remove(eldestKey)
+        }
     }
 }
 
@@ -63,10 +58,10 @@ fun main() {
     cache.put(1, 10)
     cache.put(2, 20)
 
-    println(cache.get(1))
+    println(cache.get(1)) // 10
 
     cache.put(3, 30)
 
-    println(cache.get(2))
-    println(cache.get(3))
+    println(cache.get(2)) // -1
+    println(cache.get(3)) // 30
 }
