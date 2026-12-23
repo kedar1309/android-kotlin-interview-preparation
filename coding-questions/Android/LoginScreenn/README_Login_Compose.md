@@ -2,7 +2,8 @@
 
 <img src="images/Login.png"
 alt="Android Exponential Backoff Guide LinkedIn Post"
-width="900"/>
+width="900"
+height ="500"/>
 
 
 A simple login screen built with **Jetpack Compose** and **Material 3**. It demonstrates a centered layout, a drawable image, stateful text fields, password masking, and a login button.
