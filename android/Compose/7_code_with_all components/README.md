@@ -5,6 +5,10 @@
 alt="Android Exponential Backoff Guide LinkedIn Post"
 width="900"/>
 
+<img src="images/Jetpack.png"
+alt="Android Exponential Backoff Guide LinkedIn Post"
+width="900"/>
+
 A beginner-friendly guide to frequently used Jetpack Compose UI components, with explanations and Kotlin examples.
 
 ## Table of Contents
