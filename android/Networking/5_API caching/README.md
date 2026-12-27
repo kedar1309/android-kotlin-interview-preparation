@@ -1,6 +1,6 @@
 # API Caching – Android (Kotlin + Retrofit + OkHttp)
 
-<img src="images/Android API Caching Guide.png"
+<img src="images/Caching.png"
 alt="Android API Caching Guide"
 width="900"/>
 

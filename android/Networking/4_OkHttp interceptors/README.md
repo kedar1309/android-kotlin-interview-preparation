@@ -1,5 +1,7 @@
 
-
+<img src="images/OkHttp.png"
+alt="Android API Caching Guide"
+width="900"/>
 # OkHttp Interceptor – Android (Kotlin)
 
 ## 1. What is an OkHttp Interceptor?
