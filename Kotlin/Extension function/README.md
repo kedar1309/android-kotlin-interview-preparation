@@ -1,5 +1,9 @@
 # Kotlin Extension Functions
 
+<img src="images/Extension.png"
+alt="Android Kotlin Flow Guide"
+width="900"/>
+
 ## 1. What is an Extension Function?
 
 An **Extension Function** in Kotlin allows us to add new functionality to an existing class without modifying its original source code or creating a subclass.

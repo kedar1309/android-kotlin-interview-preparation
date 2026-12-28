@@ -1,5 +1,7 @@
 # Kotlin Data Class
-
+<img src="images/Data.png"
+alt="Android Kotlin Flow Guide"
+width="900"/>
 ## 1. What is a Data Class?
 
 A **data class** in Kotlin is a special type of class used to hold data.
