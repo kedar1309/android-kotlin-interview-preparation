@@ -1,5 +1,12 @@
 # Jetpack Compose and XML Interoperability
 
+
+
+<img src="images/XML.png"
+alt="Android Exponential Backoff Guide LinkedIn Post"
+width="900"/>
+
+
 Android supports using traditional XML-based Views and Jetpack Compose together. This is helpful when adding Compose to an existing Android application or migrating screens gradually instead of rewriting the entire UI at once.
 
 There are two main approaches:

@@ -12,6 +12,28 @@ Sample output:
 
  */
 
+import java.util.*
+
+fun secondLargest(numbers: IntArray, k : Int): Int{
+    val maxHeap = PriorityQueue<Int>(compareByDescending { it })
+    for(n in numbers){
+        maxHeap.add(n)
+    }
+    var count = 0
+    var res = 0
+    while(!maxHeap.isEmpty()){
+        var pop = maxHeap.remove()
+        if(count+1 == k){
+            res = pop
+            break
+        }
+        println("pop = $pop")
+        count++
+    }
+    println("secondLargest = $res")
+    return res
+}
+
 fun secondLargest(nums: IntArray): Int? {
     var largest = Int.MIN_VALUE
     var secondLargest = Int.MIN_VALUE
